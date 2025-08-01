@@ -1,0 +1,65 @@
+<html>
+
+<head>
+    <title>Project 2</title>
+    <style>
+        body {
+
+            font-family: Arial, sans-serif;
+
+            padding: 20px;
+
+        }
+
+        button {
+
+            padding: 10px 20px;
+
+            font-size: 16px;
+
+        }
+
+        #output {
+
+            margin-top: 20px;
+
+            padding: 10px;
+
+            background-color: #f1f1f1;
+
+            border-radius: 5px;
+
+            min-height: 50px;
+
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Pizza Simulator</h1>
+    <button onclick="orderPizza()">Order Pizza</button>
+    <div id="output"></div>
+
+    <script>
+        const output = document.getElementById("output");
+
+        function delay(ms) {
+            return new Promise(resolve => setTimeout(resolve, ms));
+        }
+
+        async function orderPizza() {
+            output.innerHTML = "Step 1: Ordering pizza...<br>";
+
+            await delay(2000);
+            output.innerHTML += "Step 2: Pizza is being prepared...<br>";
+
+            await delay(3000);
+            output.innerHTML += "Step 3: Pizza is baked and ready! 🍕<br>";
+
+            await delay(1000);
+            output.innerHTML += "<strong>Order complete. Enjoy your meal!</strong>";
+        }
+    </script>
+</body>
+
+</html>
